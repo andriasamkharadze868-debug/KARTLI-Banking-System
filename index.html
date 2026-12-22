@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მთავარი | ქართლი</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div class="app">
+        <header>
+            <div class="brand">
+                <div class="logo">ქ</div>
+                <div>
+                    <h1>ქართლი <span style="font-weight:400;color:#738078">| KARTLI</span></h1><small>ციფრული
+                        ბანკი</small>
+                </div>
+            </div>
+            <nav><a class="active" href="index.html">მთავარი</a><a class="" href="loan.html">სესხი</a><a class=""
+                    href="currency.html">ვალუტა</a><a class="" href="atm.html">ბანკომატი</a></nav>
+        </header>
+        <section class="welcome">
+            <div>
+                <h2>მოგესალმებით, ქართლის ბანკში</h2>
+                <p>მართეთ თქვენი ფინანსები მარტივად და უსაფრთხოდ.</p>
+            </div><span class="tag">პირადი სივრცე</span>
+        </section>
+
+        <div class="grid">
+            <section class="card half">
+                <p class="eyebrow">სტუდენტი 1 · ფინანსები</p>
+                <h3>სესხის კალკულატორი</h3>
+                <form id="loanForm"><label>ხელფასი (₾)</label><input id="salary" type="number" placeholder="2500"
+                        required><label>სესხის თანხა (₾)</label><input id="principal" type="number" placeholder="10000"
+                        required><label>ვადა (თვე)</label><input id="months" type="number" value="12"
+                        required><button>გამოთვლა</button></form>
+                <div id="loanResult" class="result">შედეგი გამოჩნდება აქ.</div>
+            </section>
+            <section class="card half">
+                <p class="eyebrow">სტუდენტი 2 · ვალუტა</p>
+                <h3>ვალუტის კონვერტერი</h3>
+                <form id="currencyForm"><label>თანხა</label><input id="amount" type="number" step="0.01"
+                        placeholder="100" required>
+                    <div class="grid">
+                        <div class="half"><label>საიდან</label><select id="from">
+                                <option>GEL</option>
+                                <option>USD</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select></div>
+                        <div class="half"><label>სად</label><select id="to">
+                                <option>USD</option>
+                                <option>GEL</option>
+                                <option>EUR</option>
+                                <option>GBP</option>
+                            </select></div>
+                    </div><button>კონვერტაცია</button>
+                </form>
+                <div id="currencyResult" class="result">შედეგი გამოჩნდება აქ.</div>
+            </section>
+            <section class="card half">
+                <p class="eyebrow">სტუდენტი 3 · უსაფრთხოება</p>
+                <h3>ბანკომატის ავტორიზაცია</h3>
+                <form id="atmForm"><label>ბარათის ნომერი</label><input id="card" maxlength="16"
+                        placeholder="4000000000000001" required><label>PIN კოდი</label><input id="pin" type="password"
+                        maxlength="4" placeholder="1234" required><button>ავტორიზაცია</button></form>
+                <div id="atmResult" class="result">სტატუსი გამოჩნდება აქ.</div>
+                <p class="notice">დემო ბარათი: 4000000000000001 · PIN: 1234</p>
+            </section>
+            <section class="card half">
+                <h3>ბოლო ოპერაციები</h3>
+                <div class="statrow"><span>ხელფასი</span><b class="success">+ ₾ 2,400</b></div>
+                <div class="statrow"><span>სუპერმარკეტი</span><b>− ₾ 45.20</b></div>
+                <div class="statrow"><span>კომუნალური</span><b>− ₾ 120.00</b></div>
+            </section>
+        </div>
+
+        <footer>ქართლი ბანკი · სასწავლო დემო-პროექტი · რეალურ ფინანსურ ოპერაციებს არ ასრულებს</footer>
+    </div>
+    <script type="module" src="./dist/integrated.js"></script>
+</body>
+
+</html>
